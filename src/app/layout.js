@@ -1,6 +1,7 @@
 import { Roboto } from "next/font/google";
 import "./globals.css";
 import Header from "../components/Header";
+import { productsData } from "../data/products";
 
 const font = Roboto({
   variable: "--font",
@@ -16,9 +17,11 @@ export default function RootLayout({ children }) {
   return (
     <html>
       <body className={font.variable}>
-        <Header title="🛒 Loja de Eletrônicos" subtitle="Os melhores produtos com os melhores preços!
-
-" totalProducts="10" />
+        <Header 
+          title="🛒 Loja de Eletrônicos" 
+          subtitle="Os melhores produtos com os melhores preços!" 
+          totalProducts={productsData.length}
+        />
         {children}
       </body>
     </html>

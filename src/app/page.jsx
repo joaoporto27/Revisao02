@@ -17,7 +17,6 @@ export default function Home() {
 
   return (
     <div className={styles.container}>
-      <h1>Total de produtos: {productCount}</h1>
       <div className={styles.products}>
         {products.map(product => (
           <ProductCard key={product.id} product={product} />

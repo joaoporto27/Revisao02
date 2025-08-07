@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import styles from "../styles/Header.module.css";
 
@@ -7,7 +8,7 @@ export default function Header({title, subtitle, totalProducts}) {
       <h1>{title}</h1>
       <p>{subtitle}</p>
       <p>
-        📊 Total de produtos: {totalProducts}
+        Total de produtos: {totalProducts}
       </p>
     </div>
   );
